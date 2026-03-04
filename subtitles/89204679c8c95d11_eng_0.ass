@@ -1,0 +1,334 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:19.08,0:00:20.05,Default,,0,0,0,,Hee hee hee hee!
+Dialogue: 0,0:00:28.02,0:00:28.72,Default,,0,0,0,,AAAAAHH!
+Dialogue: 0,0:00:35.53,0:00:36.56,Default,,0,0,0,,AAAAHHHH!
+Dialogue: 0,0:00:39.87,0:00:44.71,Default,,0,0,0,,{\i1}Kid versus Kat versus{\i0}\N{\i1}Kid versus Kat!!!{\i0}
+Dialogue: 0,0:01:07.83,0:01:12.20,Default,,0,0,0,,Let's test out the new Captain\NBlasteroid Super Saucer.
+Dialogue: 0,0:01:12.20,0:01:14.00,Default,,0,0,0,,Here! Catch!
+Dialogue: 0,0:01:14.00,0:01:14.93,Default,,0,0,0,,OOF!
+Dialogue: 0,0:01:14.93,0:01:15.53,Default,,0,0,0,,Sorry!
+Dialogue: 0,0:01:15.53,0:01:17.56,Default,,0,0,0,,{\i1}Whoops. Sorry!{\i0}
+Dialogue: 0,0:01:17.57,0:01:19.00,Default,,0,0,0,,That's OK!
+Dialogue: 0,0:01:19.00,0:01:20.27,Default,,0,0,0,,{\i1}Sorry!{\i0}
+Dialogue: 0,0:01:20.27,0:01:21.20,Default,,0,0,0,,{\i1}Sorry!{\i0}
+Dialogue: 0,0:01:21.21,0:01:22.28,Default,,0,0,0,,Sorry!
+Dialogue: 0,0:01:22.27,0:01:23.20,Default,,0,0,0,,Sorry!
+Dialogue: 0,0:01:23.21,0:01:25.94,Default,,0,0,0,,Meow, meow, meow, meow.
+Dialogue: 0,0:01:25.94,0:01:29.21,Default,,0,0,0,,Here comes the\NBurtonburger Bullet!
+Dialogue: 0,0:01:33.55,0:01:37.09,Default,,0,0,0,,BURTONBUR-- Oh\NMr. Scallywag.
+Dialogue: 0,0:01:37.09,0:01:39.16,Default,,0,0,0,,Are you getting\Nfresh with me?
+Dialogue: 0,0:01:42.56,0:01:43.56,Default,,0,0,0,,Ack!
+Dialogue: 0,0:01:44.56,0:01:45.59,Default,,0,0,0,,I caught it!
+Dialogue: 0,0:01:45.60,0:01:49.34,Default,,0,0,0,,Um, why do you look like\Nyour dad all of a sudden?
+Dialogue: 0,0:01:49.33,0:01:50.03,Default,,0,0,0,,Huh?
+Dialogue: 0,0:01:52.81,0:01:53.64,Default,,0,0,0,,{\i1}Meow?{\i0}
+Dialogue: 0,0:02:01.65,0:02:02.95,Default,,0,0,0,,BEEP!
+Dialogue: 0,0:02:06.02,0:02:08.69,Default,,0,0,0,,I've been trying\Nto figure that one out
+Dialogue: 0,0:02:08.69,0:02:10.19,Default,,0,0,0,,ever since he moved in.
+Dialogue: 0,0:02:14.29,0:02:18.59,Default,,0,0,0,,Wait'll you see what I\Ngot from the House of Swap!
+Dialogue: 0,0:02:19.23,0:02:20.30,Default,,0,0,0,,What is it?
+Dialogue: 0,0:02:20.30,0:02:21.90,Default,,0,0,0,,What's going on, Daddy?
+Dialogue: 0,0:02:22.60,0:02:23.60,Default,,0,0,0,,Yeow!
+Dialogue: 0,0:02:23.60,0:02:24.60,Default,,0,0,0,,Check it out!
+Dialogue: 0,0:02:25.20,0:02:28.23,Default,,0,0,0,,Boy, these old\Nhinges need some oil!
+Dialogue: 0,0:02:30.01,0:02:30.94,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:02:30.94,0:02:32.74,Default,,0,0,0,,{\i1}My very own drum set!{\i0}
+Dialogue: 0,0:02:32.74,0:02:36.18,Default,,0,0,0,,{\i1}I had a drum set{\i0}\N{\i1}when I was your age{\i0}
+Dialogue: 0,0:02:36.18,0:02:38.38,Default,,0,0,0,,and I used to bash it\Nup day and night!
+Dialogue: 0,0:02:38.38,0:02:39.98,Default,,0,0,0,,What did you play, Henry?
+Dialogue: 0,0:02:39.99,0:02:41.22,Default,,0,0,0,,Oh. Heh heh.
+Dialogue: 0,0:02:41.22,0:02:42.85,Default,,0,0,0,,It's me, Dennis,\NMr. Burtonburger.
+Dialogue: 0,0:02:42.86,0:02:44.79,Default,,0,0,0,,I just look like\Nmy dad right now.
+Dialogue: 0,0:02:44.79,0:02:47.62,Default,,0,0,0,,Daddy, where's my present?
+Dialogue: 0,0:02:47.63,0:02:51.80,Default,,0,0,0,,Oh! Uh, well\NMillie, uh, I...
+Dialogue: 0,0:02:51.80,0:02:52.33,Default,,0,0,0,,AGH!
+Dialogue: 0,0:02:52.33,0:02:56.83,Default,,0,0,0,,We'll go back and get you\Nsomething of your own, OK?
+Dialogue: 0,0:02:56.84,0:02:59.41,Default,,0,0,0,,First I better fix\Nthis squeaky trunk.
+Dialogue: 0,0:03:04.34,0:03:05.41,Default,,0,0,0,,There she is Coop!
+Dialogue: 0,0:03:05.41,0:03:07.18,Default,,0,0,0,,And here's your sticks!
+Dialogue: 0,0:03:07.18,0:03:08.38,Default,,0,0,0,,All right!
+Dialogue: 0,0:03:08.38,0:03:09.85,Default,,0,0,0,,You wanna stay and watch?
+Dialogue: 0,0:03:09.85,0:03:12.82,Default,,0,0,0,,We're going to see if we\Ncan't find something
+Dialogue: 0,0:03:12.82,0:03:14.32,Default,,0,0,0,,for Millie at\Nthe 'House of Swap'!
+Dialogue: 0,0:03:14.32,0:03:17.36,Default,,0,0,0,,And it'll be way better\Nthan dumb ol' drums.
+Dialogue: 0,0:03:17.36,0:03:18.76,Default,,0,0,0,,Have fun!
+Dialogue: 0,0:03:19.79,0:03:20.79,Default,,0,0,0,,Huh?
+Dialogue: 0,0:03:39.04,0:03:43.08,Default,,0,0,0,,An hour of non-stop drumming\Nsure makes a guy thirsty!
+Dialogue: 0,0:03:45.32,0:03:46.32,Default,,0,0,0,,Alley Oop!
+Dialogue: 0,0:03:49.92,0:03:51.19,Default,,0,0,0,,Back to the ol' skins!
+Dialogue: 0,0:03:56.36,0:03:57.39,Default,,0,0,0,,My new drums!
+Dialogue: 0,0:03:59.93,0:04:01.46,Default,,0,0,0,,You did this!
+Dialogue: 0,0:04:05.70,0:04:08.13,Default,,0,0,0,,You're going down, Kat!
+Dialogue: 0,0:04:08.14,0:04:10.07,Default,,0,0,0,,Get ready to get smashed!
+Dialogue: 0,0:04:12.38,0:04:13.41,Default,,0,0,0,,What's wrong, Kat?
+Dialogue: 0,0:04:13.41,0:04:14.34,Default,,0,0,0,,Got an earache?
+Dialogue: 0,0:04:15.41,0:04:18.24,Default,,0,0,0,,Then I guess I\Nshouldn't do .... THIS!
+Dialogue: 0,0:04:23.36,0:04:25.33,Default,,0,0,0,,You want to get\Naway from the noise?
+Dialogue: 0,0:04:25.32,0:04:27.12,Default,,0,0,0,,Maybe you should\Njust leave then!
+Dialogue: 0,0:04:27.96,0:04:29.86,Default,,0,0,0,,OK, have it your way.
+Dialogue: 0,0:04:33.83,0:04:36.93,Default,,0,0,0,,Hot! Hot! Hot! Hot! Hot!
+Dialogue: 0,0:04:36.94,0:04:40.41,Default,,0,0,0,,Ya know Kat, there's a lot of\Nnoisy things in this house.
+Dialogue: 0,0:04:41.21,0:04:43.24,Default,,0,0,0,,AAH!
+Dialogue: 0,0:04:44.28,0:04:45.21,Default,,0,0,0,,Grrrrrrr.
+Dialogue: 0,0:04:47.78,0:04:49.38,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:04:49.38,0:04:51.85,Default,,0,0,0,,I'll find SOMETHING in this\Nhouse you can't destroy, Kat!
+Dialogue: 0,0:05:04.23,0:05:05.23,Default,,0,0,0,,Where're you goin', Kat?
+Dialogue: 0,0:05:05.23,0:05:06.93,Default,,0,0,0,,He wants to hear\Na song, Millie.
+Dialogue: 0,0:05:06.93,0:05:10.16,Default,,0,0,0,,OK! Hey! Mr. Kat\Nlooks kinda sick.
+Dialogue: 0,0:05:10.17,0:05:11.80,Default,,0,0,0,,Uh... well...
+Dialogue: 0,0:05:11.80,0:05:14.43,Default,,0,0,0,,Did you know singing\Nmakes sick kitties better?
+Dialogue: 0,0:05:14.44,0:05:16.14,Default,,0,0,0,,Really? I can sing!
+Dialogue: 0,0:05:17.24,0:05:20.44,Default,,0,0,0,,And that's one noise\Nmaker you can't destroy.
+Dialogue: 0,0:05:20.45,0:05:22.92,Default,,0,0,0,,Ladies and Gentlemen...
+Dialogue: 0,0:05:22.91,0:05:24.28,Default,,0,0,0,,Millieee!
+Dialogue: 0,0:05:45.87,0:05:47.84,Default,,0,0,0,,Hey, buzz off, Kat.
+Dialogue: 0,0:05:59.05,0:06:00.88,Default,,0,0,0,,The end.
+Dialogue: 0,0:06:00.89,0:06:02.36,Default,,0,0,0,,Bravo, sweet potato!
+Dialogue: 0,0:06:02.35,0:06:05.45,Default,,0,0,0,,I'm trying to make Mr. Kat\Nfeel better by singing, Daddy!
+Dialogue: 0,0:06:05.46,0:06:08.36,Default,,0,0,0,,Well then, I've got\Njust the thing to help.
+Dialogue: 0,0:06:08.36,0:06:10.06,Default,,0,0,0,,My old clarinet!
+Dialogue: 0,0:06:10.06,0:06:11.29,Default,,0,0,0,,Together with your\Nsinging, Millie,
+Dialogue: 0,0:06:11.30,0:06:13.23,Default,,0,0,0,,this is sure to\Nhelp Kat with...
+Dialogue: 0,0:06:14.47,0:06:16.27,Default,,0,0,0,,whatever's bugging him.
+Dialogue: 0,0:06:16.27,0:06:17.50,Default,,0,0,0,,Wait! I wanna play too!
+Dialogue: 0,0:06:17.50,0:06:18.97,Default,,0,0,0,,Let's jam!
+Dialogue: 0,0:06:19.94,0:06:21.41,Default,,0,0,0,,1, 2, 3, 4!
+Dialogue: 0,0:06:24.11,0:06:25.24,Default,,0,0,0,,Look! It's working!
+Dialogue: 0,0:06:25.24,0:06:27.04,Default,,0,0,0,,{\i1}Mr. Kat's even dancing!{\i0}
+Dialogue: 0,0:06:37.39,0:06:39.59,Default,,0,0,0,,Hey guys, what do you\Nsay we take this outside
+Dialogue: 0,0:06:39.59,0:06:41.16,Default,,0,0,0,,and have a parade!
+Dialogue: 0,0:06:54.31,0:06:56.58,Default,,0,0,0,,{\i1}CUT OUT THAT RACKET!{\i0}
+Dialogue: 0,0:06:57.34,0:06:59.24,Default,,0,0,0,,Old Lady Munson!
+Dialogue: 0,0:06:59.24,0:07:00.97,Default,,0,0,0,,Hello, Mrs. Munson.
+Dialogue: 0,0:07:00.98,0:07:02.98,Default,,0,0,0,,Oh, hello Millie dear.
+Dialogue: 0,0:07:02.98,0:07:04.45,Default,,0,0,0,,Millie was just\Ngiving Mr. Kat
+Dialogue: 0,0:07:04.45,0:07:07.99,Default,,0,0,0,,a little singing therapy,\NOld Lady, er, Mrs. Munson.
+Dialogue: 0,0:07:07.99,0:07:10.56,Default,,0,0,0,,I didn't bother you, did I?
+Dialogue: 0,0:07:10.56,0:07:13.46,Default,,0,0,0,,You could never bother\Nme, Millie dear.
+Dialogue: 0,0:07:13.46,0:07:17.23,Default,,0,0,0,,You, on the other hand, stop\Nstrangling that clarinet.
+Dialogue: 0,0:07:17.23,0:07:20.36,Default,,0,0,0,,{\i1}If there's one thing I can't{\i0}\N{\i1}stand, it's a clarinet!{\i0}
+Dialogue: 0,0:07:20.37,0:07:23.10,Default,,0,0,0,,{\i1}Especially when{\i0}\N{\i1}some buffoon{\i0}
+Dialogue: 0,0:07:23.10,0:07:25.33,Default,,0,0,0,,{\i1}makes it sound like a{\i0}\N{\i1}monkey in a meat grinder!{\i0}
+Dialogue: 0,0:07:25.34,0:07:27.21,Default,,0,0,0,,TAKE A LESSON!
+Dialogue: 0,0:07:27.21,0:07:31.08,Default,,0,0,0,,I was third chair in\Nthe high school band,\NI'll have you know!
+Dialogue: 0,0:07:31.08,0:07:33.38,Default,,0,0,0,,Hunh. Guess I better\Ntake my clarinet inside.
+Dialogue: 0,0:07:33.38,0:07:35.11,Default,,0,0,0,,Where did I put it anyway?
+Dialogue: 0,0:07:35.11,0:07:36.64,Default,,0,0,0,,And where's Mr. Kat?
+Dialogue: 0,0:07:36.65,0:07:38.52,Default,,0,0,0,,Yeah. That's what\NI'd like to know.
+Dialogue: 0,0:07:38.52,0:07:42.29,Default,,0,0,0,,Ooh. I can sing my 'where\Nare you Mr. Kat' song!
+Dialogue: 0,0:07:42.29,0:07:46.06,Default,,0,0,0,,{\i1}WHERE ARE YOU MR KAT?{\i0}
+Dialogue: 0,0:07:50.43,0:07:52.23,Default,,0,0,0,,I think she's\Nlost her voice.
+Dialogue: 0,0:07:54.37,0:07:59.54,Default,,0,0,0,,Your throat needs warm tea,\Nhoney and a long, long rest.
+Dialogue: 0,0:07:59.54,0:08:02.24,Default,,0,0,0,,{\i1}But I need to sing{\i0}\N{\i1}Mr. Kat all better.{\i0}
+Dialogue: 0,0:08:02.24,0:08:05.14,Default,,0,0,0,,Great. Now what am I going\Nto use to get rid of...
+Dialogue: 0,0:08:05.14,0:08:05.47,Default,,0,0,0,,Kat!
+Dialogue: 0,0:08:05.48,0:08:08.68,Default,,0,0,0,,Heh. Looks like it's up\Nto me for an encore.
+Dialogue: 0,0:08:20.32,0:08:21.05,Default,,0,0,0,,Huh?
+Dialogue: 0,0:08:21.49,0:08:22.42,Default,,0,0,0,,Aah!
+Dialogue: 0,0:08:22.43,0:08:26.30,Default,,0,0,0,,{\i1}or I'll tell Dad what{\i0}\N{\i1}you did to my drum set!{\i0}
+Dialogue: 0,0:08:26.30,0:08:29.27,Default,,0,0,0,,Yeah? Well, get an\Nearful of... this!
+Dialogue: 0,0:08:30.17,0:08:31.47,Default,,0,0,0,,OK...
+Dialogue: 0,0:08:49.52,0:08:51.32,Default,,0,0,0,,Coop? What's going\Non up there?
+Dialogue: 0,0:08:51.62,0:08:54.09,Default,,0,0,0,,Nothing. Everything's\Ncool, Dad.
+Dialogue: 0,0:08:54.09,0:08:55.32,Default,,0,0,0,,Daddy, the tea worked.
+Dialogue: 0,0:08:55.33,0:08:57.26,Default,,0,0,0,,My throat is all better!
+Dialogue: 0,0:08:57.26,0:08:58.46,Default,,0,0,0,,That's great news, Millie!
+Dialogue: 0,0:08:58.46,0:09:00.53,Default,,0,0,0,,Then the show must go on!
+Dialogue: 0,0:09:06.04,0:09:10.24,Default,,0,0,0,,I'll make the whole city feel\Nbetter with those speakers!
+Dialogue: 0,0:09:10.24,0:09:11.64,Default,,0,0,0,,You sure will, Millie.
+Dialogue: 0,0:09:11.64,0:09:13.24,Default,,0,0,0,,You sure will.
+Dialogue: 0,0:09:14.31,0:09:16.18,Default,,0,0,0,,Mraow!
+Dialogue: 0,0:09:22.25,0:09:23.62,Default,,0,0,0,,Millie! You're on!
+Dialogue: 0,0:09:25.26,0:09:26.53,Default,,0,0,0,,Any time, Millie!
+Dialogue: 0,0:09:26.53,0:09:28.36,Default,,0,0,0,,Grrr!
+Dialogue: 0,0:09:28.36,0:09:30.39,Default,,0,0,0,,My voice is a\Ndelicate instrument.
+Dialogue: 0,0:09:31.43,0:09:32.56,Default,,0,0,0,,Millie!
+Dialogue: 0,0:09:32.56,0:09:34.29,Default,,0,0,0,,GRRR!
+Dialogue: 0,0:09:59.32,0:10:00.65,Default,,0,0,0,,Grrrrrrrrr.
+Dialogue: 0,0:10:07.67,0:10:11.17,Default,,0,0,0,,Don't you kids think this\Nmight be just a little loud?
+Dialogue: 0,0:10:11.17,0:10:13.10,Default,,0,0,0,,Dad, Dad, look!
+Dialogue: 0,0:10:14.31,0:10:15.44,Default,,0,0,0,,DAD!
+Dialogue: 0,0:10:28.35,0:10:30.69,Default,,0,0,0,,AAAAH!
+Dialogue: 0,0:10:30.69,0:10:31.69,Default,,0,0,0,,OOF!
+Dialogue: 0,0:10:31.69,0:10:32.72,Default,,0,0,0,,Wow, that was lucky!
+Dialogue: 0,0:10:34.22,0:10:34.69,Default,,0,0,0,,Huh?
+Dialogue: 0,0:10:40.33,0:10:41.46,Default,,0,0,0,,Are you guys OK?
+Dialogue: 0,0:10:41.47,0:10:43.17,Default,,0,0,0,,That was quite a fall.
+Dialogue: 0,0:10:43.17,0:10:46.47,Default,,0,0,0,,Unfortunately, I think\NKat's feeling a lot better.
+Dialogue: 0,0:10:46.47,0:10:48.34,Default,,0,0,0,,Thank you. Thank you.
+Dialogue: 0,0:10:48.34,0:10:50.57,Default,,0,0,0,,And now for my encore.
+Dialogue: 0,0:10:50.58,0:10:52.78,Default,,0,0,0,,{\i1}NOOOOO!!!!{\i0}
+Dialogue: 0,0:10:52.78,0:10:55.35,Default,,0,0,0,,Always leave your fans\Nwanting more, Sweet Pea!
+Dialogue: 0,0:10:55.35,0:10:58.28,Default,,0,0,0,,I'm tired of\Nkaraoke anyways.
+Dialogue: 0,0:11:02.89,0:11:04.42,Default,,0,0,0,,{\i1}Hello!{\i0}
+Dialogue: 0,0:11:04.42,0:11:05.79,Default,,0,0,0,,Whatcha got there?
+Dialogue: 0,0:11:05.79,0:11:07.32,Default,,0,0,0,,My violin!
+Dialogue: 0,0:11:09.89,0:11:11.59,Default,,0,0,0,,How 'bout later, Sweetie?
+Dialogue: 0,0:11:11.60,0:11:13.50,Default,,0,0,0,,Let's see what's on TV.
+Dialogue: 0,0:11:15.37,0:11:20.21,Default,,0,0,0,,I was enjoying the peace and\Nquiet anyways, weren't you?
+Dialogue: 0,0:11:37.56,0:11:39.66,Default,,0,0,0,,Meow? Meow?
+Dialogue: 0,0:12:20.93,0:12:21.66,Default,,0,0,0,,AAAAHHHH!
+Dialogue: 0,0:12:23.20,0:12:23.90,Default,,0,0,0,,What was that?
+Dialogue: 0,0:12:28.51,0:12:29.61,Default,,0,0,0,,AAAAHHHH!
+Dialogue: 0,0:12:29.61,0:12:32.28,Default,,0,0,0,,Meow, meow.
+Dialogue: 0,0:12:34.41,0:12:36.51,Default,,0,0,0,,Somebody forgot to\Nput on the brake.
+Dialogue: 0,0:12:36.51,0:12:40.45,Default,,0,0,0,,Oh well, now we can use the\Ninsurance money to renovate!
+Dialogue: 0,0:12:40.45,0:12:41.52,Default,,0,0,0,,I want a game room!
+Dialogue: 0,0:12:41.52,0:12:43.72,Default,,0,0,0,,Ooh, I want a\Nprincess castle!
+Dialogue: 0,0:12:43.72,0:12:47.35,Default,,0,0,0,,Kids, a job that big means I'll\Nneed some special helpers!
+Dialogue: 0,0:12:47.36,0:12:48.79,Default,,0,0,0,,Hear that, Mr. Kat?
+Dialogue: 0,0:12:48.79,0:12:51.42,Default,,0,0,0,,We're going to be\NDaddy's special helpers!
+Dialogue: 0,0:12:51.43,0:12:53.46,Default,,0,0,0,,Game room, here I come!
+Dialogue: 0,0:12:53.47,0:12:55.57,Default,,0,0,0,,Dad, you can count on me.
+Dialogue: 0,0:12:59.90,0:13:02.33,Default,,0,0,0,,Heh heh.
+Dialogue: 0,0:13:09.68,0:13:10.55,Default,,0,0,0,,Remember, Son.
+Dialogue: 0,0:13:10.55,0:13:12.35,Default,,0,0,0,,Measure twice, cut once.
+Dialogue: 0,0:13:12.35,0:13:13.42,Default,,0,0,0,,Got it, Dad.
+Dialogue: 0,0:13:14.25,0:13:14.85,Default,,0,0,0,,{\i1}Uh oh.{\i0}
+Dialogue: 0,0:13:21.43,0:13:22.76,Default,,0,0,0,,Special Helper Millie\Nand Mr. Kat
+Dialogue: 0,0:13:22.76,0:13:24.73,Default,,0,0,0,,reporting\Nfor duty, Daddy.
+Dialogue: 0,0:13:24.73,0:13:26.03,Default,,0,0,0,,I'll hold that!
+Dialogue: 0,0:13:26.03,0:13:27.30,Default,,0,0,0,,Let go, Millie.
+Dialogue: 0,0:13:27.30,0:13:28.73,Default,,0,0,0,,I'm helping Daddy too!
+Dialogue: 0,0:13:31.97,0:13:33.67,Default,,0,0,0,,Kids?
+Dialogue: 0,0:13:34.57,0:13:36.27,Default,,0,0,0,,See? Now you hurt Daddy.
+Dialogue: 0,0:13:36.27,0:13:36.74,Default,,0,0,0,,Did not!
+Dialogue: 0,0:13:38.71,0:13:39.94,Default,,0,0,0,,Hey hey hey hey hey!
+Dialogue: 0,0:13:39.94,0:13:41.51,Default,,0,0,0,,That's enough now.
+Dialogue: 0,0:13:41.51,0:13:43.44,Default,,0,0,0,,There's room\Nfor two helpers.
+Dialogue: 0,0:13:43.45,0:13:44.58,Default,,0,0,0,,Hmmm.
+Dialogue: 0,0:13:44.58,0:13:46.48,Default,,0,0,0,,Here's an important\Njob, Sweet Pea.
+Dialogue: 0,0:13:46.48,0:13:49.38,Default,,0,0,0,,Glue these together and hold\Nthem tight till they're dry.
+Dialogue: 0,0:13:49.39,0:13:50.42,Default,,0,0,0,,OK, Daddy.
+Dialogue: 0,0:13:52.06,0:13:54.73,Default,,0,0,0,,You can help spread\Nthe glue, Mr. Kat.
+Dialogue: 0,0:13:54.73,0:13:56.96,Default,,0,0,0,,And Coop, bring me\None of those two-by-fours.
+Dialogue: 0,0:13:56.96,0:13:59.09,Default,,0,0,0,,One two by four,\Ncoming through!
+Dialogue: 0,0:13:59.96,0:14:01.49,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:14:01.50,0:14:03.80,Default,,0,0,0,,Yes, but not\Nthrough the wall.
+Dialogue: 0,0:14:05.47,0:14:08.60,Default,,0,0,0,,It  was  Kat!
+Dialogue: 0,0:14:08.61,0:14:12.35,Default,,0,0,0,,Oh, OK. That one was me.
+Dialogue: 0,0:14:12.34,0:14:15.51,Default,,0,0,0,,You sure picked the wrong\Nassistant for that job, Daddy!
+Dialogue: 0,0:14:23.02,0:14:24.35,Default,,0,0,0,,Cat food?
+Dialogue: 0,0:14:30.46,0:14:33.63,Default,,0,0,0,,Kat's hiding Fishy\NFrisky Bits in the wall!
+Dialogue: 0,0:14:33.63,0:14:35.56,Default,,0,0,0,,Who knows what else\Nwe'll find in here?
+Dialogue: 0,0:14:35.57,0:14:40.47,Default,,0,0,0,,More food or maybe even some\Ndangerous space weapons!
+Dialogue: 0,0:14:40.47,0:14:44.41,Default,,0,0,0,,Obviously, the builders put\Nit in there as insulation.
+Dialogue: 0,0:14:48.11,0:14:50.48,Default,,0,0,0,,Looks like you're\Nstuck with me, Mr. Kat!
+Dialogue: 0,0:14:51.58,0:14:52.85,Default,,0,0,0,,Ooh ooh. Ooh ooh.
+Dialogue: 0,0:14:52.85,0:14:54.52,Default,,0,0,0,,I'll help, Daddy.
+Dialogue: 0,0:14:54.52,0:14:59.62,Default,,0,0,0,,You have to be aware of\Neverything around you\Non a construction site.
+Dialogue: 0,0:15:09.57,0:15:10.67,Default,,0,0,0,,What are you up to?
+Dialogue: 0,0:15:11.47,0:15:15.04,Default,,0,0,0,,Coop, if you want that game\Nroom, you have to behave.
+Dialogue: 0,0:15:15.04,0:15:17.44,Default,,0,0,0,,I could always make it\NKat's bedroom instead.
+Dialogue: 0,0:15:26.02,0:15:27.75,Default,,0,0,0,,It's one of Kat's\Nevil weapons!
+Dialogue: 0,0:15:27.75,0:15:30.68,Default,,0,0,0,,See, Dad? I told you that\Ncat's up to no good.
+Dialogue: 0,0:15:30.69,0:15:36.09,Default,,0,0,0,,I must have left it\Nthere when I vacuumed cat\Nhair out of the vents.
+Dialogue: 0,0:15:36.09,0:15:37.69,Default,,0,0,0,,Uh, Kat doesn't have hair.
+Dialogue: 0,0:15:39.13,0:15:43.07,Default,,0,0,0,,Oh right. Well, at least\Nnow you can use the vacuum\Nto clean up your mess!
+Dialogue: 0,0:15:43.07,0:15:46.41,Default,,0,0,0,,Let's get some dry wall\Nto patch that hole.
+Dialogue: 0,0:15:47.81,0:15:49.54,Default,,0,0,0,,You think that's\Nfunny, tuna breath?
+Dialogue: 0,0:15:51.04,0:15:51.94,Default,,0,0,0,,AAAHHH!
+Dialogue: 0,0:15:51.94,0:15:53.54,Default,,0,0,0,,{\i1}Whoa.{\i0}
+Dialogue: 0,0:15:53.54,0:15:54.81,Default,,0,0,0,,Dad? Dad!
+Dialogue: 0,0:15:57.45,0:15:58.18,Default,,0,0,0,,Ooof!
+Dialogue: 0,0:16:02.92,0:16:04.49,Default,,0,0,0,,No!
+Dialogue: 0,0:16:04.49,0:16:07.56,Default,,0,0,0,,{\i1}How hard could{\i0}\N{\i1}it be to vacuum?{\i0}
+Dialogue: 0,0:16:07.56,0:16:08.86,Default,,0,0,0,,Dad, that was no vacuum.
+Dialogue: 0,0:16:08.86,0:16:10.63,Default,,0,0,0,,It was a lethal\Nvapourizing ray gun
+Dialogue: 0,0:16:10.63,0:16:12.56,Default,,0,0,0,,built by that sinister,\Nmutant mole!
+Dialogue: 0,0:16:13.87,0:16:18.04,Default,,0,0,0,,A mutant mole who plays\Nwith balls of yarn.
+Dialogue: 0,0:16:19.57,0:16:20.14,Default,,0,0,0,,Meow.
+Dialogue: 0,0:16:25.84,0:16:27.01,Default,,0,0,0,,Dad! Come quick!
+Dialogue: 0,0:16:27.01,0:16:28.58,Default,,0,0,0,,Agh!
+Dialogue: 0,0:16:28.58,0:16:30.15,Default,,0,0,0,,What now, Son?
+Dialogue: 0,0:16:30.15,0:16:32.82,Default,,0,0,0,,Uh, can I get you a hammer?
+Dialogue: 0,0:16:43.86,0:16:44.63,Default,,0,0,0,,Dad!
+Dialogue: 0,0:16:46.93,0:16:48.70,Default,,0,0,0,,Yes?
+Dialogue: 0,0:16:48.70,0:16:50.53,Default,,0,0,0,,Looking good, heh heh.
+Dialogue: 0,0:16:51.50,0:16:52.47,Default,,0,0,0,,Let's just finish.
+Dialogue: 0,0:16:52.47,0:16:54.94,Default,,0,0,0,,{\i1}The best thing about painting{\i0}
+Dialogue: 0,0:16:54.94,0:16:57.07,Default,,0,0,0,,is the house is your canvas!
+Dialogue: 0,0:16:57.08,0:17:00.15,Default,,0,0,0,,That's why I'm painting\Na giant mural of Mr. Kat!
+Dialogue: 0,0:17:02.25,0:17:06.15,Default,,0,0,0,,Thanks to you I'm\Nstuck on clean-up duty.
+Dialogue: 0,0:17:06.15,0:17:07.78,Default,,0,0,0,,How lame is that?
+Dialogue: 0,0:17:11.49,0:17:12.99,Default,,0,0,0,,Meow?
+Dialogue: 0,0:17:15.19,0:17:16.19,Default,,0,0,0,,Cool!
+Dialogue: 0,0:17:20.26,0:17:22.66,Default,,0,0,0,,Whoa! Hello? Hello?
+Dialogue: 0,0:17:24.70,0:17:26.84,Default,,0,0,0,,Oh man, wait'll\NDad sees this!
+Dialogue: 0,0:17:26.84,0:17:28.84,Default,,0,0,0,,This will prove I've\Nbeen right all along.
+Dialogue: 0,0:17:31.04,0:17:32.11,Default,,0,0,0,,HISSSSS!
+Dialogue: 0,0:17:42.15,0:17:43.55,Default,,0,0,0,,Coop! Millie!
+Dialogue: 0,0:17:43.55,0:17:43.98,Default,,0,0,0,,The ladder?
+Dialogue: 0,0:17:44.96,0:17:45.63,Default,,0,0,0,,Huh?
+Dialogue: 0,0:17:45.62,0:17:46.89,Default,,0,0,0,,Aaaaah!
+Dialogue: 0,0:17:50.73,0:17:52.70,Default,,0,0,0,,Dad, it was Kat again.
+Dialogue: 0,0:17:52.70,0:17:55.57,Default,,0,0,0,,And this helmet can\Ncontact an alien cat world,
+Dialogue: 0,0:17:55.57,0:17:58.64,Default,,0,0,0,,{\i1}filled with hairless cats{\i0}\N{\i1}with advanced technology.{\i0}
+Dialogue: 0,0:17:58.64,0:18:00.24,Default,,0,0,0,,LUNCH BREAK!
+Dialogue: 0,0:18:04.01,0:18:08.31,Default,,0,0,0,,We're a little behind\Nschedule, what with all\Nthe extra repair work.
+Dialogue: 0,0:18:08.31,0:18:12.55,Default,,0,0,0,,I shouldn't lose my\Nprincess castle just\N'cause Coop's a klutz!
+Dialogue: 0,0:18:12.55,0:18:17.29,Default,,0,0,0,,Coop, forget the\Ncat or your game room\Nbecomes the cat room.
+Dialogue: 0,0:18:18.82,0:18:19.99,Default,,0,0,0,,Will do, Dad!
+Dialogue: 0,0:18:19.99,0:18:20.99,Default,,0,0,0,,I promise!
+Dialogue: 0,0:18:20.99,0:18:22.66,Default,,0,0,0,,Good then, break's over!
+Dialogue: 0,0:18:22.66,0:18:25.33,Default,,0,0,0,,Remember, no more\NKat-astrophes.
+Dialogue: 0,0:18:25.33,0:18:26.56,Default,,0,0,0,,Heh heh.
+Dialogue: 0,0:18:26.56,0:18:27.26,Default,,0,0,0,,Get it?
+Dialogue: 0,0:18:27.27,0:18:28.90,Default,,0,0,0,,Heh heh. Good one, Dad.
+Dialogue: 0,0:18:28.90,0:18:31.10,Default,,0,0,0,,First I'm gonna\Nget that game room.
+Dialogue: 0,0:18:31.10,0:18:32.33,Default,,0,0,0,,Then I'm gonna get you!
+Dialogue: 0,0:18:59.40,0:19:01.43,Default,,0,0,0,,{\i1}OK, Millie, let her rip!{\i0}
+Dialogue: 0,0:19:04.20,0:19:05.23,Default,,0,0,0,,One princess tower!
+Dialogue: 0,0:19:05.24,0:19:06.74,Default,,0,0,0,,And one game room!
+Dialogue: 0,0:19:06.74,0:19:09.31,Default,,0,0,0,,Now let's go check\Non your brother.
+Dialogue: 0,0:19:20.82,0:19:22.29,Default,,0,0,0,,So, what do you\Nthink, Sport?
+Dialogue: 0,0:19:22.29,0:19:23.86,Default,,0,0,0,,Awesome, Dad!
+Dialogue: 0,0:19:23.86,0:19:25.86,Default,,0,0,0,,My new game room\Nis the coolest!
+Dialogue: 0,0:19:25.86,0:19:27.23,Default,,0,0,0,,I'm proud of you, kiddo.
+Dialogue: 0,0:19:27.23,0:19:28.96,Default,,0,0,0,,You put your nose\Nto the grindstone
+Dialogue: 0,0:19:28.96,0:19:32.06,Default,,0,0,0,,and managed not to destroy\Nanything else -- much!
+Dialogue: 0,0:19:32.06,0:19:35.26,Default,,0,0,0,,And now I'm gonna make\Ndinner in my new kitchen!
+Dialogue: 0,0:19:35.27,0:19:36.27,Default,,0,0,0,,{\i1}Weeeeeeeeee!{\i0}
+Dialogue: 0,0:19:41.91,0:19:43.14,Default,,0,0,0,,Meow?
+Dialogue: 0,0:19:43.14,0:19:45.34,Default,,0,0,0,,You know? I can live\Nwith being the only one
+Dialogue: 0,0:19:45.34,0:19:48.14,Default,,0,0,0,,{\i1}who knows Kat's secret{\i0}\N{\i1}as long as I have this!{\i0}
+Dialogue: 0,0:19:50.05,0:19:51.72,Default,,0,0,0,,Oh no! NO!
+Dialogue: 0,0:19:53.28,0:19:56.31,Default,,0,0,0,,When Dad sees your\Nlittle ice ray in action,
+Dialogue: 0,0:19:56.32,0:19:58.19,Default,,0,0,0,,he'll have to believe me!
+Dialogue: 0,0:19:59.76,0:20:01.13,Default,,0,0,0,,Dad! Dad!
+Dialogue: 0,0:20:04.09,0:20:05.06,Default,,0,0,0,,Hey!
+Dialogue: 0,0:20:05.66,0:20:06.76,Default,,0,0,0,,AAAAAAHHH!
+Dialogue: 0,0:20:08.30,0:20:09.43,Default,,0,0,0,,Ow ow! My finger!
+Dialogue: 0,0:20:12.84,0:20:14.34,Default,,0,0,0,,Coop? Dinner's almost ready.
+Dialogue: 0,0:20:14.34,0:20:15.37,Default,,0,0,0,,Yikes!
+Dialogue: 0,0:20:15.37,0:20:17.04,Default,,0,0,0,,Time to defrost that fridge.
+Dialogue: 0,0:20:19.21,0:20:20.41,Default,,0,0,0,,Agh!
+Dialogue: 0,0:20:20.41,0:20:23.24,Default,,0,0,0,,Coop! Did you take my tiara?
+Dialogue: 0,0:20:27.02,0:20:28.99,Default,,0,0,0,,You can run but\Nyou can't-sliiide!
+Dialogue: 0,0:20:32.06,0:20:32.86,Default,,0,0,0,,Gotcha!
+Dialogue: 0,0:20:35.36,0:20:36.89,Default,,0,0,0,,This one-Coop\Nwrecking crew
+Dialogue: 0,0:20:36.89,0:20:39.69,Default,,0,0,0,,is gonna de-weaponize\Nyou once and for all!
+Dialogue: 0,0:20:42.17,0:20:45.71,Default,,0,0,0,,Unless of course you have all\Nyour weapons ready to use on me.
+Dialogue: 0,0:21:19.20,0:21:20.00,Default,,0,0,0,,Agh!
+Dialogue: 0,0:21:21.91,0:21:26.15,Default,,0,0,0,,My princess castle!
+Dialogue: 0,0:21:26.14,0:21:30.24,Default,,0,0,0,,I was hoping the princess\Ncastle would last longer\Nthan six minutes, Son.
+Dialogue: 0,0:21:30.25,0:21:32.32,Default,,0,0,0,,That's the end of\Nyour game room too.
+Dialogue: 0,0:21:32.32,0:21:34.35,Default,,0,0,0,,But, but, but ... Kat!
+Dialogue: 0,0:21:34.35,0:21:35.52,Default,,0,0,0,,No more buts.
+Dialogue: 0,0:21:35.52,0:21:36.85,Default,,0,0,0,,Just clean.
+Dialogue: 0,0:21:36.85,0:21:38.12,Default,,0,0,0,,But But!
+Dialogue: 0,0:21:38.12,0:21:39.19,Default,,0,0,0,,Aw.
+Dialogue: 0,0:21:43.09,0:21:45.99,Default,,0,0,0,,Hmmmm.
+Dialogue: 0,0:21:52.20,0:21:55.47,Default,,0,0,0,,Coolest video game ever!
